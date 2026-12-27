@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- 沿用现有项目惯例：直接以 spring-boot 2.7.18 为父（JDK 1.8 兼容的最后版本） -->
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>2.7.18</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>com.example</groupId>
+    <artifactId>designpattern</artifactId>
+    <version>1.0.0</version>
+    <packaging>pom</packaging>
+    <name>designpattern</name>
+    <description>31种设计模式（GoF 23 + J2EE 8）Maven 聚合教学项目，环境 Spring Boot 2.7.18 / JDK 1.8</description>
+
+    <properties>
+        <java.version>1.8</java.version>
+        <!-- JDK17 编译时强制 Java8 语法+API 双约束：使用 List.of/var/String.isBlank 等会直接编译报错 -->
+    </properties>
+
+    <!-- 公共依赖：所有子模块统一继承 spring-boot-starter（版本由 BOM 管理，无需写版本号）。
+         Demo 运行时只用 JDK（System.out），Spring 类仅在注释中对照讲解。 -->
+    <dependencies>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter</artifactId>
+        </dependency>
+    </dependencies>
+
+    <modules>
+        <!-- 创建型（8） -->
+        <module>design-pattern-singleton</module>
+        <module>design-pattern-multiton</module>
+        <module>design-pattern-simple-factory</module>
+        <module>design-pattern-factory-method</module>
+        <module>design-pattern-abstract-factory</module>
+        <module>design-pattern-builder</module>
+        <module>design-pattern-prototype</module>
+        <module>design-pattern-monostate</module>
+
+        <!-- 结构型（7） -->
+        <module>design-pattern-adapter</module>
+        <module>design-pattern-bridge</module>
+        <module>design-pattern-composite</module>
+        <module>design-pattern-decorator</module>
+        <module>design-pattern-facade</module>
+        <module>design-pattern-flyweight</module>
+        <module>design-pattern-proxy</module>
+
+        <!-- 行为型（12） -->
+        <module>design-pattern-chain-of-responsibility</module>
+        <module>design-pattern-command</module>
+        <module>design-pattern-interpreter</module>
+        <module>design-pattern-iterator</module>
+        <module>design-pattern-mediator</module>
+        <module>design-pattern-memento</module>
+        <module>design-pattern-observer</module>
+        <module>design-pattern-state</module>
+        <module>design-pattern-strategy</module>
+        <module>design-pattern-template-method</module>
+        <module>design-pattern-visitor</module>
+        <module>design-pattern-acyclic-visitor</module>
+
+        <!-- J2EE（20） -->
+        <module>design-pattern-mvc</module>
+        <module>design-pattern-view-helper</module>
+        <module>design-pattern-business-delegate</module>
+        <module>design-pattern-session-facade</module>
+        <module>design-pattern-composite-entity</module>
+        <module>design-pattern-dao</module>
+        <module>design-pattern-front-controller</module>
+        <module>design-pattern-intercepting-filter</module>
+        <module>design-pattern-service-locator</module>
+        <module>design-pattern-transfer-object</module>
+        <module>design-pattern-value-list-handler</module>
+        <module>design-pattern-dispatcher-view</module>
+        <module>design-pattern-service-to-worker</module>
+        <module>design-pattern-application-service</module>
+        <module>design-pattern-business-object</module>
+        <module>design-pattern-page-controller</module>
+        <module>design-pattern-template-view</module>
+        <module>design-pattern-composite-view</module>
+        <module>design-pattern-service-activator</module>
+        <module>design-pattern-web-service-broker</module>
+
+        <!-- 扩展模式——架构与设计（77） -->
+        <module>design-pattern-null-object</module>
+        <module>design-pattern-object-pool</module>
+        <module>design-pattern-callback</module>
+        <module>design-pattern-specification</module>
+        <module>design-pattern-registry</module>
+        <module>design-pattern-repository</module>
+        <module>design-pattern-unit-of-work</module>
+        <module>design-pattern-fluent-interface</module>
+        <module>design-pattern-dependency-injection</module>
+        <module>design-pattern-data-mapper</module>
+        <module>design-pattern-identity-map</module>
+        <module>design-pattern-active-record</module>
+        <module>design-pattern-circuit-breaker</module>
+        <module>design-pattern-retry</module>
+        <module>design-pattern-blackboard</module>
+        <module>design-pattern-delegation</module>
+        <module>design-pattern-query-object</module>
+        <module>design-pattern-marker-interface</module>
+        <module>design-pattern-feature-flag</module>
+        <module>design-pattern-cqrs</module>
+        <module>design-pattern-mvp</module>
+        <module>design-pattern-mvvm</module>
+        <module>design-pattern-game-loop</module>
+        <module>design-pattern-double-buffer</module>
+        <module>design-pattern-component</module>
+        <module>design-pattern-type-object</module>
+        <module>design-pattern-money</module>
+        <module>design-pattern-table-data-gateway</module>
+        <module>design-pattern-row-data-gateway</module>
+        <module>design-pattern-optimistic-offline-lock</module>
+        <module>design-pattern-plugin</module>
+        <module>design-pattern-event-sourcing</module>
+        <module>design-pattern-strangler-fig</module>
+        <module>design-pattern-pipes-and-filters</module>
+        <module>design-pattern-microkernel</module>
+        <module>design-pattern-master-slave</module>
+        <module>design-pattern-api-gateway</module>
+        <module>design-pattern-saga</module>
+        <module>design-pattern-timeout</module>
+        <module>design-pattern-cache-aside</module>
+        <module>design-pattern-event-bus</module>
+        <module>design-pattern-memoization</module>
+        <module>design-pattern-role-object</module>
+        <module>design-pattern-broker</module>
+        <module>design-pattern-service-discovery</module>
+        <module>design-pattern-sidecar</module>
+        <module>design-pattern-scheduler</module>
+        <module>design-pattern-lazy-load</module>
+        <module>design-pattern-metadata-mapping</module>
+        <module>design-pattern-service-stub</module>
+        <module>design-pattern-command-processor</module>
+        <module>design-pattern-two-step-view</module>
+        <module>design-pattern-record-set</module>
+        <module>design-pattern-embedded-value</module>
+        <module>design-pattern-implicit-lock</module>
+        <module>design-pattern-pessimistic-offline-lock</module>
+        <module>design-pattern-layer-supertype</module>
+        <module>design-pattern-pac</module>
+        <module>design-pattern-layers</module>
+        <module>design-pattern-reflection</module>
+        <module>design-pattern-forwarder-receiver</module>
+        <module>design-pattern-client-dispatcher-server</module>
+        <module>design-pattern-view-handler</module>
+        <module>design-pattern-component-configurator</module>
+        <module>design-pattern-wrapper-facade</module>
+        <module>design-pattern-subclass-sandbox</module>
+        <module>design-pattern-update-method</module>
+        <module>design-pattern-bff</module>
+        <module>design-pattern-ambassador</module>
+        <module>design-pattern-anti-corruption-layer</module>
+        <module>design-pattern-domain-event</module>
+        <module>design-pattern-idempotent-consumer</module>
+        <module>design-pattern-transactional-outbox</module>
+        <module>design-pattern-message-router</module>
+        <module>design-pattern-splitter-aggregator</module>
+        <module>design-pattern-dead-letter-queue</module>
+        <module>design-pattern-spatial-partition</module>
+
+        <!-- 扩展模式——并发与对象管理（28） -->
+        <module>design-pattern-worker-thread</module>
+        <module>design-pattern-balking</module>
+        <module>design-pattern-immutable</module>
+        <module>design-pattern-lazy-initialization</module>
+        <module>design-pattern-guarded-suspension</module>
+        <module>design-pattern-read-write-lock</module>
+        <module>design-pattern-producer-consumer</module>
+        <module>design-pattern-active-object</module>
+        <module>design-pattern-future-promise</module>
+        <module>design-pattern-two-phase-termination</module>
+        <module>design-pattern-thread-specific-storage</module>
+        <module>design-pattern-thread-per-message</module>
+        <module>design-pattern-reactor</module>
+        <module>design-pattern-half-sync-half-async</module>
+        <module>design-pattern-dirty-flag</module>
+        <module>design-pattern-event-queue</module>
+        <module>design-pattern-monitor-object</module>
+        <module>design-pattern-copy-on-write</module>
+        <module>design-pattern-fork-join</module>
+        <module>design-pattern-leader-follower</module>
+        <module>design-pattern-barrier</module>
+        <module>design-pattern-token-bucket</module>
+        <module>design-pattern-bulkhead</module>
+        <module>design-pattern-proactor</module>
+        <module>design-pattern-scoped-locking</module>
+        <module>design-pattern-thread-safe-interface</module>
+        <module>design-pattern-asynchronous-completion-token</module>
+        <module>design-pattern-backpressure</module>
+    </modules>
+</project>
