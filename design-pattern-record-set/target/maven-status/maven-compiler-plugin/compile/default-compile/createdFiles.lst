@@ -1,0 +1,4 @@
+com\example\designpattern\recordset\Row.class
+com\example\designpattern\recordset\RecordSetDemo.class
+com\example\designpattern\recordset\BidirectionalRecordSet.class
+com\example\designpattern\recordset\RecordSet.class

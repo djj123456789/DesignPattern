@@ -1,0 +1,6 @@
+com\example\designpattern\state\PlayerContext.class
+com\example\designpattern\state\StopState.class
+com\example\designpattern\state\StartState.class
+com\example\designpattern\state\StateDemo.class
+com\example\designpattern\state\FastForwardState.class
+com\example\designpattern\state\State.class

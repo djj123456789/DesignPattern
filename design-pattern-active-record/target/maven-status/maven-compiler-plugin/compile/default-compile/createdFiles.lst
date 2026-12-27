@@ -1,0 +1,4 @@
+com\example\designpattern\activerecord\User.class
+com\example\designpattern\activerecord\ActiveRecordDemo.class
+com\example\designpattern\activerecord\UserWithValidation.class
+com\example\designpattern\activerecord\MockTable.class

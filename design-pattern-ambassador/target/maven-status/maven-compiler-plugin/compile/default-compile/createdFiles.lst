@@ -1,0 +1,4 @@
+com\example\designpattern\ambassador\AmbassadorProxy.class
+com\example\designpattern\ambassador\RemoteService.class
+com\example\designpattern\ambassador\AmbassadorDemo.class
+com\example\designpattern\ambassador\Client.class

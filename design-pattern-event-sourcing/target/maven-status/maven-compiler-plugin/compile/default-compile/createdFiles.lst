@@ -1,0 +1,6 @@
+com\example\designpattern\eventsourcing\AccountEvent$EventType.class
+com\example\designpattern\eventsourcing\Account.class
+com\example\designpattern\eventsourcing\EventSourcingDemo.class
+com\example\designpattern\eventsourcing\AccountEvent.class
+com\example\designpattern\eventsourcing\AccountSnapshot.class
+com\example\designpattern\eventsourcing\EventStore.class

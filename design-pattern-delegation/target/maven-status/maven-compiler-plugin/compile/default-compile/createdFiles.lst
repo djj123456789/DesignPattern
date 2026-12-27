@@ -1,0 +1,5 @@
+com\example\designpattern\delegation\FilePrinter.class
+com\example\designpattern\delegation\DelegatingPrinter.class
+com\example\designpattern\delegation\DelegationDemo.class
+com\example\designpattern\delegation\RealPrinter.class
+com\example\designpattern\delegation\Printer.class

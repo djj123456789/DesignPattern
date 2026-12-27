@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.example</groupId>
+        <artifactId>designpattern</artifactId>
+        <version>1.0.0</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+    <artifactId>design-pattern-subclass-sandbox</artifactId>
+    <name>design-pattern-subclass-sandbox</name>
+    <description>子类沙盒模式（Subclass Sandbox，游戏编程类）：基类提供受保护操作集当“积木盒”，子类在安全边界内自由组合出各自行为</description>
+</project>

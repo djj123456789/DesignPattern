@@ -1,0 +1,4 @@
+com\example\designpattern\mediator\User.class
+com\example\designpattern\mediator\ChatRoom.class
+com\example\designpattern\mediator\MediatorDemo.class
+com\example\designpattern\mediator\BotUser.class

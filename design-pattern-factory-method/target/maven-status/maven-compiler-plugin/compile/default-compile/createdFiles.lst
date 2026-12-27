@@ -1,0 +1,9 @@
+com\example\designpattern\factorymethod\ProductAFactory.class
+com\example\designpattern\factorymethod\TruckFactory.class
+com\example\designpattern\factorymethod\ProductBFactory.class
+com\example\designpattern\factorymethod\ProductC.class
+com\example\designpattern\factorymethod\FactoryMethodDemo.class
+com\example\designpattern\factorymethod\Product.class
+com\example\designpattern\factorymethod\ProductFactory.class
+com\example\designpattern\factorymethod\ProductB.class
+com\example\designpattern\factorymethod\ProductA.class

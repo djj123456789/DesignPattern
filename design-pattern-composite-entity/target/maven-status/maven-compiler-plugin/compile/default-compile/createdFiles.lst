@@ -1,0 +1,8 @@
+com\example\designpattern\compositeentity\Client.class
+com\example\designpattern\compositeentity\CompositeEntity.class
+com\example\designpattern\compositeentity\CoarseGrainedObject.class
+com\example\designpattern\compositeentity\ExtendedCoarseGrainedObject.class
+com\example\designpattern\compositeentity\DependentObject2.class
+com\example\designpattern\compositeentity\DependentObject1.class
+com\example\designpattern\compositeentity\CompositeEntityDemo.class
+com\example\designpattern\compositeentity\DependentObject3.class

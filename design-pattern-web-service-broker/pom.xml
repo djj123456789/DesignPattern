@@ -1,0 +1,12 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.example</groupId>
+        <artifactId>designpattern</artifactId>
+        <version>1.0.0</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+    <artifactId>design-pattern-web-service-broker</artifactId>
+    <name>design-pattern-web-service-broker</name>
+    <description>Web 服务代理模式（J2EE 模式）：代理把内部服务包装成 Web 服务，做协议转换与安全隔离，内部实现不直接暴露</description>
+</project>

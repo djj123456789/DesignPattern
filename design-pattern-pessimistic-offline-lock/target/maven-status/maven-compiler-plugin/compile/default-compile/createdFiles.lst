@@ -1,0 +1,5 @@
+com\example\designpattern\pessimisticofflinelock\LockManager.class
+com\example\designpattern\pessimisticofflinelock\Document.class
+com\example\designpattern\pessimisticofflinelock\LockConflictException.class
+com\example\designpattern\pessimisticofflinelock\PessimisticOfflineLockDemo.class
+com\example\designpattern\pessimisticofflinelock\DocumentRepository.class

@@ -1,0 +1,6 @@
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-circuit-breaker\src\main\java\com\example\designpattern\circuitbreaker\CircuitBreakerState.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-circuit-breaker\src\main\java\com\example\designpattern\circuitbreaker\RemoteService.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-circuit-breaker\src\main\java\com\example\designpattern\circuitbreaker\CircuitBreaker.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-circuit-breaker\src\main\java\com\example\designpattern\circuitbreaker\PatternRemoteService.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-circuit-breaker\src\main\java\com\example\designpattern\circuitbreaker\CircuitBreakerDemo.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-circuit-breaker\src\main\java\com\example\designpattern\circuitbreaker\FlakyRemoteService.java

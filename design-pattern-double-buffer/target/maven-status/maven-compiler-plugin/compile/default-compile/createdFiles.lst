@@ -1,0 +1,6 @@
+com\example\designpattern\doublebuffer\SingleBufferDisplay.class
+com\example\designpattern\doublebuffer\ReaderTask.class
+com\example\designpattern\doublebuffer\DoubleBufferDisplay.class
+com\example\designpattern\doublebuffer\FrameBuffer.class
+com\example\designpattern\doublebuffer\DoubleBufferDemo.class
+com\example\designpattern\doublebuffer\WriterTask.class

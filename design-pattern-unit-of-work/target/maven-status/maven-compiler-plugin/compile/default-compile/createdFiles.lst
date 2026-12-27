@@ -1,0 +1,6 @@
+com\example\designpattern\unitofwork\Entity$EntityStatus.class
+com\example\designpattern\unitofwork\Entity.class
+com\example\designpattern\unitofwork\InMemoryDatabase.class
+com\example\designpattern\unitofwork\User.class
+com\example\designpattern\unitofwork\UnitOfWork.class
+com\example\designpattern\unitofwork\UnitOfWorkDemo.class

@@ -1,0 +1,12 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.example</groupId>
+        <artifactId>designpattern</artifactId>
+        <version>1.0.0</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+    <artifactId>design-pattern-splitter-aggregator</artifactId>
+    <name>design-pattern-splitter-aggregator</name>
+    <description>拆分聚合模式（EIP 企业集成模式）：大消息拆成小消息并行处理，再按订单号聚合汇总，提高吞吐</description>
+</project>

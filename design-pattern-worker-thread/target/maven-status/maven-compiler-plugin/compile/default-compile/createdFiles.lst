@@ -1,0 +1,5 @@
+com\example\designpattern\workerthread\WorkerThreadDemo.class
+com\example\designpattern\workerthread\Channel.class
+com\example\designpattern\workerthread\ClientThread.class
+com\example\designpattern\workerthread\Channel$1.class
+com\example\designpattern\workerthread\Request.class

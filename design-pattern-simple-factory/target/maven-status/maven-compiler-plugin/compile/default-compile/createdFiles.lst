@@ -1,0 +1,6 @@
+com\example\designpattern\simplefactory\Circle.class
+com\example\designpattern\simplefactory\ShapeFactory.class
+com\example\designpattern\simplefactory\Shape.class
+com\example\designpattern\simplefactory\SimpleFactoryDemo.class
+com\example\designpattern\simplefactory\Square.class
+com\example\designpattern\simplefactory\Rectangle.class

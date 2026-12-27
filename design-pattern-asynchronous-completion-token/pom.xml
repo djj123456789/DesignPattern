@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.example</groupId>
+        <artifactId>designpattern</artifactId>
+        <version>1.0.0</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+    <artifactId>design-pattern-asynchronous-completion-token</artifactId>
+    <name>design-pattern-asynchronous-completion-token</name>
+    <description>异步完成令牌模式（Asynchronous Completion Token，并发类）：取衣牌式令牌关联异步请求与响应，完成后凭牌回调，主线程不被阻塞</description>
+</project>

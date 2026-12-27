@@ -1,0 +1,6 @@
+com\example\designpattern\componentconfigurator\LogComponent.class
+com\example\designpattern\componentconfigurator\Component.class
+com\example\designpattern\componentconfigurator\ComponentConfigurator.class
+com\example\designpattern\componentconfigurator\Reconfigurable.class
+com\example\designpattern\componentconfigurator\MetricComponent.class
+com\example\designpattern\componentconfigurator\ComponentConfiguratorDemo.class

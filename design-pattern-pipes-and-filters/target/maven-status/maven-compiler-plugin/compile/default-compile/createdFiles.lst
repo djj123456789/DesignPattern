@@ -1,0 +1,7 @@
+com\example\designpattern\pipesandfilters\Data.class
+com\example\designpattern\pipesandfilters\PipesAndFiltersDemo.class
+com\example\designpattern\pipesandfilters\Filter.class
+com\example\designpattern\pipesandfilters\TrimFilter.class
+com\example\designpattern\pipesandfilters\ReplaceFilter.class
+com\example\designpattern\pipesandfilters\Pipeline.class
+com\example\designpattern\pipesandfilters\UppercaseFilter.class

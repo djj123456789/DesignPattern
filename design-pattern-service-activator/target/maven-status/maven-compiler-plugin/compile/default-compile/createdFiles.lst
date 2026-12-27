@@ -1,0 +1,8 @@
+com\example\designpattern\serviceactivator\Message.class
+com\example\designpattern\serviceactivator\ServiceActivator.class
+com\example\designpattern\serviceactivator\MessageChannel.class
+com\example\designpattern\serviceactivator\OrderProcessor.class
+com\example\designpattern\serviceactivator\Processor.class
+com\example\designpattern\serviceactivator\ServiceActivatorDemo.class
+com\example\designpattern\serviceactivator\NotificationProcessor.class
+com\example\designpattern\serviceactivator\ServiceActivator$1.class

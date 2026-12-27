@@ -1,0 +1,5 @@
+com\example\designpattern\proxy\Image.class
+com\example\designpattern\proxy\ProxyImage.class
+com\example\designpattern\proxy\RealImage.class
+com\example\designpattern\proxy\CountingProxyImage.class
+com\example\designpattern\proxy\ProxyDemo.class

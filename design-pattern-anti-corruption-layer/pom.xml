@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.example</groupId>
+        <artifactId>designpattern</artifactId>
+        <version>1.0.0</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>design-pattern-anti-corruption-layer</artifactId>
+    <name>design-pattern-anti-corruption-layer</name>
+    <description>防腐层模式（Anti-Corruption Layer，DDD 架构类）：在领域模型与外部遗留系统之间加一道翻译隔离墙，外部脏数据不污染领域</description>
+</project>

@@ -1,0 +1,8 @@
+com\example\designpattern\microkernel\ReportService.class
+com\example\designpattern\microkernel\AlertService.class
+com\example\designpattern\microkernel\Microkernel.class
+com\example\designpattern\microkernel\LogService.class
+com\example\designpattern\microkernel\ExternalService.class
+com\example\designpattern\microkernel\FaultyService.class
+com\example\designpattern\microkernel\HardcodedKernel.class
+com\example\designpattern\microkernel\MicrokernelDemo.class

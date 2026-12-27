@@ -1,0 +1,4 @@
+com\example\designpattern\spatialpartition\Grid.class
+com\example\designpattern\spatialpartition\SpatialPartitionDemo.class
+com\example\designpattern\spatialpartition\Unit.class
+com\example\designpattern\spatialpartition\BruteForceSearcher.class

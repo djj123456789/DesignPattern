@@ -1,0 +1,7 @@
+com\example\designpattern\threadspecificstorage\SharedUserContext.class
+com\example\designpattern\threadspecificstorage\BusinessService.class
+com\example\designpattern\threadspecificstorage\User.class
+com\example\designpattern\threadspecificstorage\UserContext$1.class
+com\example\designpattern\threadspecificstorage\ThreadSpecificStorageDemo.class
+com\example\designpattern\threadspecificstorage\UserContext.class
+com\example\designpattern\threadspecificstorage\ClientThread.class

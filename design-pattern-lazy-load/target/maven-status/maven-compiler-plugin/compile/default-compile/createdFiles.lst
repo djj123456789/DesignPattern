@@ -1,0 +1,6 @@
+com\example\designpattern\lazyload\Customer.class
+com\example\designpattern\lazyload\SupplierLazyOrderList.class
+com\example\designpattern\lazyload\LazyOrderList.class
+com\example\designpattern\lazyload\OrderRepository.class
+com\example\designpattern\lazyload\Order.class
+com\example\designpattern\lazyload\LazyLoadDemo.class

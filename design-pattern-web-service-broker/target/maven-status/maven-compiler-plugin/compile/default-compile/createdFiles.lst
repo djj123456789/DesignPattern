@@ -1,0 +1,5 @@
+com\example\designpattern\webservicebroker\DirectCallClient.class
+com\example\designpattern\webservicebroker\WebServiceBrokerDemo.class
+com\example\designpattern\webservicebroker\InternalService.class
+com\example\designpattern\webservicebroker\WebClient.class
+com\example\designpattern\webservicebroker\WebServiceBroker.class

@@ -1,0 +1,8 @@
+com\example\designpattern\messagerouter\DefaultHandler.class
+com\example\designpattern\messagerouter\HardcodedDispatcher.class
+com\example\designpattern\messagerouter\OrderHandler.class
+com\example\designpattern\messagerouter\MessageRouter.class
+com\example\designpattern\messagerouter\MessageHandler.class
+com\example\designpattern\messagerouter\MessageRouterDemo.class
+com\example\designpattern\messagerouter\PaymentHandler.class
+com\example\designpattern\messagerouter\Message.class

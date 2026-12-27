@@ -1,0 +1,8 @@
+com\example\designpattern\visitor\DiscountVisitor.class
+com\example\designpattern\visitor\ShoppingCartVisitor.class
+com\example\designpattern\visitor\FruitElement.class
+com\example\designpattern\visitor\VisitorDemo.class
+com\example\designpattern\visitor\Element.class
+com\example\designpattern\visitor\Visitor.class
+com\example\designpattern\visitor\WeightVisitor.class
+com\example\designpattern\visitor\BookElement.class

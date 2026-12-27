@@ -1,0 +1,7 @@
+com\example\designpattern\compositeview\PageComponent.class
+com\example\designpattern\compositeview\CompositePage.class
+com\example\designpattern\compositeview\FooterView.class
+com\example\designpattern\compositeview\ContentView.class
+com\example\designpattern\compositeview\HeaderView.class
+com\example\designpattern\compositeview\NavigationView.class
+com\example\designpattern\compositeview\CompositeViewDemo.class

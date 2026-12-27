@@ -1,0 +1,6 @@
+com\example\designpattern\deadletterqueue\MessageBroker.class
+com\example\designpattern\deadletterqueue\NaiveBrokerWithoutDlq.class
+com\example\designpattern\deadletterqueue\Message.class
+com\example\designpattern\deadletterqueue\DeadLetterQueueDemo.class
+com\example\designpattern\deadletterqueue\DeadLetterQueue.class
+com\example\designpattern\deadletterqueue\MessageProcessor.class

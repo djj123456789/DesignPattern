@@ -1,0 +1,6 @@
+com\example\designpattern\command\CommandDemo.class
+com\example\designpattern\command\Command.class
+com\example\designpattern\command\Light.class
+com\example\designpattern\command\LightOffCommand.class
+com\example\designpattern\command\LightOnCommand.class
+com\example\designpattern\command\RemoteControl.class

@@ -1,0 +1,5 @@
+com\example\designpattern\sidecar\SidecarContainer.class
+com\example\designpattern\sidecar\AppService.class
+com\example\designpattern\sidecar\LogSidecar.class
+com\example\designpattern\sidecar\MetricSidecar.class
+com\example\designpattern\sidecar\SidecarDemo.class

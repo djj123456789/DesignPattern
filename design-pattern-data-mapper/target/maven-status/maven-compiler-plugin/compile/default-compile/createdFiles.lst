@@ -1,0 +1,6 @@
+com\example\designpattern\datamapper\MockDatabase.class
+com\example\designpattern\datamapper\UserMapper.class
+com\example\designpattern\datamapper\DataMapperDemo.class
+com\example\designpattern\datamapper\User.class
+com\example\designpattern\datamapper\DirectUserMapper.class
+com\example\designpattern\datamapper\UserMapperImpl.class

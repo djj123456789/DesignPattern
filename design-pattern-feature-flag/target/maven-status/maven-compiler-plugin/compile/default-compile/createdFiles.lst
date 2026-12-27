@@ -1,0 +1,6 @@
+com\example\designpattern\featureflag\FeatureFlagDemo.class
+com\example\designpattern\featureflag\PaymentService.class
+com\example\designpattern\featureflag\OldPaymentService.class
+com\example\designpattern\featureflag\FeatureFlags.class
+com\example\designpattern\featureflag\NewPaymentService.class
+com\example\designpattern\featureflag\FeatureToggleService.class

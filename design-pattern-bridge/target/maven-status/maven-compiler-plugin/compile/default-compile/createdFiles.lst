@@ -1,0 +1,8 @@
+com\example\designpattern\bridge\BlueCircle.class
+com\example\designpattern\bridge\DrawAPI.class
+com\example\designpattern\bridge\Square.class
+com\example\designpattern\bridge\GreenCircle.class
+com\example\designpattern\bridge\RedCircle.class
+com\example\designpattern\bridge\BridgeDemo.class
+com\example\designpattern\bridge\Circle.class
+com\example\designpattern\bridge\Shape.class

@@ -1,0 +1,5 @@
+com\example\designpattern\viewhandler\ViewHandlerDemo.class
+com\example\designpattern\viewhandler\View.class
+com\example\designpattern\viewhandler\OrderView.class
+com\example\designpattern\viewhandler\UserView.class
+com\example\designpattern\viewhandler\ViewHandler.class

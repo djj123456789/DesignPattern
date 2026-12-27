@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.example</groupId>
+        <artifactId>designpattern</artifactId>
+        <version>1.0.0</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+    <artifactId>design-pattern-acyclic-visitor</artifactId>
+    <name>design-pattern-acyclic-visitor</name>
+    <description>无环访问者模式（Acyclic Visitor，行为型变体）：访问者按元素类型实现小接口、元素用 instanceof 判断支持与否，新增元素不破坏已有访问者</description>
+</project>

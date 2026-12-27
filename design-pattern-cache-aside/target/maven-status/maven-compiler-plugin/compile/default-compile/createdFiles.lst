@@ -1,0 +1,4 @@
+com\example\designpattern\cacheaside\Cache.class
+com\example\designpattern\cacheaside\CacheAsideDemo.class
+com\example\designpattern\cacheaside\CacheAsideService.class
+com\example\designpattern\cacheaside\MockDatabase.class

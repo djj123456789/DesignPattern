@@ -1,0 +1,4 @@
+com\example\designpattern\fluentinterface\Order.class
+com\example\designpattern\fluentinterface\OrderBuilder.class
+com\example\designpattern\fluentinterface\SqlQuery.class
+com\example\designpattern\fluentinterface\FluentInterfaceDemo.class

@@ -1,0 +1,8 @@
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-message-router\src\main\java\com\example\designpattern\messagerouter\Message.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-message-router\src\main\java\com\example\designpattern\messagerouter\MessageRouterDemo.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-message-router\src\main\java\com\example\designpattern\messagerouter\MessageHandler.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-message-router\src\main\java\com\example\designpattern\messagerouter\DefaultHandler.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-message-router\src\main\java\com\example\designpattern\messagerouter\MessageRouter.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-message-router\src\main\java\com\example\designpattern\messagerouter\OrderHandler.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-message-router\src\main\java\com\example\designpattern\messagerouter\HardcodedDispatcher.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-message-router\src\main\java\com\example\designpattern\messagerouter\PaymentHandler.java

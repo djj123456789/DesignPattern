@@ -1,0 +1,5 @@
+com\example\designpattern\applicationservice\InventoryDomainService.class
+com\example\designpattern\applicationservice\Order.class
+com\example\designpattern\applicationservice\PaymentDomainService.class
+com\example\designpattern\applicationservice\OrderApplicationService.class
+com\example\designpattern\applicationservice\ApplicationServiceDemo.class

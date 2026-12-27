@@ -1,0 +1,4 @@
+com\example\designpattern\layersupertype\BaseEntity.class
+com\example\designpattern\layersupertype\User.class
+com\example\designpattern\layersupertype\Order.class
+com\example\designpattern\layersupertype\LayerSupertypeDemo.class

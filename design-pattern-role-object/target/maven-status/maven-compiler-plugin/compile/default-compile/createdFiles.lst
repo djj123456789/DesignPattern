@@ -1,0 +1,7 @@
+com\example\designpattern\roleobject\CustomerCore.class
+com\example\designpattern\roleobject\MonolithicCustomer.class
+com\example\designpattern\roleobject\InvestorRole.class
+com\example\designpattern\roleobject\BorrowerRole.class
+com\example\designpattern\roleobject\Role.class
+com\example\designpattern\roleobject\Customer.class
+com\example\designpattern\roleobject\RoleObjectDemo.class

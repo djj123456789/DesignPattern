@@ -1,0 +1,8 @@
+com\example\designpattern\splitteraggregator\Aggregator.class
+com\example\designpattern\splitteraggregator\SerialKitchen.class
+com\example\designpattern\splitteraggregator\ItemMessage.class
+com\example\designpattern\splitteraggregator\SplitterAggregatorDemo$1.class
+com\example\designpattern\splitteraggregator\SplitterAggregatorDemo.class
+com\example\designpattern\splitteraggregator\OrderMessage.class
+com\example\designpattern\splitteraggregator\Splitter.class
+com\example\designpattern\splitteraggregator\ItemProcessor.class

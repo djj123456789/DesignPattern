@@ -1,0 +1,5 @@
+com\example\designpattern\dirtyflag\Document.class
+com\example\designpattern\dirtyflag\Editor.class
+com\example\designpattern\dirtyflag\NaiveDocument.class
+com\example\designpattern\dirtyflag\AutoSaver.class
+com\example\designpattern\dirtyflag\DirtyFlagDemo.class

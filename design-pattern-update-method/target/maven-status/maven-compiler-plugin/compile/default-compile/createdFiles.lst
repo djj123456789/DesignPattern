@@ -1,0 +1,7 @@
+com\example\designpattern\updatemethod\Npc.class
+com\example\designpattern\updatemethod\GameObject.class
+com\example\designpattern\updatemethod\GameWorld.class
+com\example\designpattern\updatemethod\UpdateMethodDemo.class
+com\example\designpattern\updatemethod\Drone.class
+com\example\designpattern\updatemethod\Player.class
+com\example\designpattern\updatemethod\HardcodedGameWorld.class

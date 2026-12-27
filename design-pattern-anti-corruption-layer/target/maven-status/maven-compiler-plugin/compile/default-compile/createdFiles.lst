@@ -1,0 +1,5 @@
+com\example\designpattern\anticorruptionlayer\AclTranslator.class
+com\example\designpattern\anticorruptionlayer\Customer.class
+com\example\designpattern\anticorruptionlayer\LegacySystem.class
+com\example\designpattern\anticorruptionlayer\AntiCorruptionLayerDemo.class
+com\example\designpattern\anticorruptionlayer\DomainService.class

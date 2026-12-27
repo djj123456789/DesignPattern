@@ -1,0 +1,7 @@
+com\example\designpattern\bff\MobileBff.class
+com\example\designpattern\bff\Order.class
+com\example\designpattern\bff\User.class
+com\example\designpattern\bff\WebBff.class
+com\example\designpattern\bff\OrderService.class
+com\example\designpattern\bff\BffDemo.class
+com\example\designpattern\bff\UserService.class

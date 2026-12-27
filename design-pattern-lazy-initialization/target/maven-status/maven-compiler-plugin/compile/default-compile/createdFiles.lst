@@ -1,0 +1,4 @@
+com\example\designpattern\lazyinit\ExpensiveResource.class
+com\example\designpattern\lazyinit\ResourceHolder.class
+com\example\designpattern\lazyinit\LazyInitDemo$1.class
+com\example\designpattern\lazyinit\LazyInitDemo.class

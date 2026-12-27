@@ -1,0 +1,6 @@
+com\example\designpattern\iterator\ReverseNameIterator.class
+com\example\designpattern\iterator\Container.class
+com\example\designpattern\iterator\NameIterator.class
+com\example\designpattern\iterator\Iterator.class
+com\example\designpattern\iterator\NameRepository.class
+com\example\designpattern\iterator\IteratorDemo.class

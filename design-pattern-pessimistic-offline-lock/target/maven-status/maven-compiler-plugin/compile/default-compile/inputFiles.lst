@@ -1,0 +1,5 @@
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-pessimistic-offline-lock\src\main\java\com\example\designpattern\pessimisticofflinelock\LockManager.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-pessimistic-offline-lock\src\main\java\com\example\designpattern\pessimisticofflinelock\Document.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-pessimistic-offline-lock\src\main\java\com\example\designpattern\pessimisticofflinelock\DocumentRepository.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-pessimistic-offline-lock\src\main\java\com\example\designpattern\pessimisticofflinelock\PessimisticOfflineLockDemo.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-pessimistic-offline-lock\src\main\java\com\example\designpattern\pessimisticofflinelock\LockConflictException.java

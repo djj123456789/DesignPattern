@@ -1,0 +1,8 @@
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-transactional-outbox\src\main\java\com\example\designpattern\transactionaloutbox\OutboxStatus.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-transactional-outbox\src\main\java\com\example\designpattern\transactionaloutbox\OrderService.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-transactional-outbox\src\main\java\com\example\designpattern\transactionaloutbox\TransactionalOutboxDemo.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-transactional-outbox\src\main\java\com\example\designpattern\transactionaloutbox\OrderServiceDirectSend.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-transactional-outbox\src\main\java\com\example\designpattern\transactionaloutbox\MessageRelay.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-transactional-outbox\src\main\java\com\example\designpattern\transactionaloutbox\OutboxTable.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-transactional-outbox\src\main\java\com\example\designpattern\transactionaloutbox\MessageBroker.java
+D:\AsialnfoProject\springboot\DesignPattern\design-pattern-transactional-outbox\src\main\java\com\example\designpattern\transactionaloutbox\OutboxMessage.java

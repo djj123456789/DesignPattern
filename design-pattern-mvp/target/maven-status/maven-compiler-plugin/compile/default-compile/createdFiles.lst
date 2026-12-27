@@ -1,0 +1,6 @@
+com\example\designpattern\mvp\UserModel.class
+com\example\designpattern\mvp\ConsoleUserView.class
+com\example\designpattern\mvp\UserView.class
+com\example\designpattern\mvp\MvpDemo.class
+com\example\designpattern\mvp\User.class
+com\example\designpattern\mvp\UserPresenter.class

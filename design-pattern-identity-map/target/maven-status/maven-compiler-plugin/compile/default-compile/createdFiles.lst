@@ -1,0 +1,6 @@
+com\example\designpattern\identitymap\NaiveUserFinder.class
+com\example\designpattern\identitymap\IdentityMapDemo.class
+com\example\designpattern\identitymap\User.class
+com\example\designpattern\identitymap\UserIdentityMap.class
+com\example\designpattern\identitymap\MockDatabase.class
+com\example\designpattern\identitymap\UserFinder.class

@@ -1,0 +1,8 @@
+com\example\designpattern\servicediscovery\ServiceConsumer.class
+com\example\designpattern\servicediscovery\ServiceInstance.class
+com\example\designpattern\servicediscovery\LoadBalancer.class
+com\example\designpattern\servicediscovery\RoundRobinLoadBalancer.class
+com\example\designpattern\servicediscovery\ServiceRegistry.class
+com\example\designpattern\servicediscovery\ServiceProvider.class
+com\example\designpattern\servicediscovery\RandomLoadBalancer.class
+com\example\designpattern\servicediscovery\ServiceDiscoveryDemo.class

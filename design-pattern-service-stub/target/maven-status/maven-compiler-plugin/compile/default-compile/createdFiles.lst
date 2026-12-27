@@ -1,0 +1,6 @@
+com\example\designpattern\servicestub\RealPaymentService.class
+com\example\designpattern\servicestub\ServiceStubDemo.class
+com\example\designpattern\servicestub\Client.class
+com\example\designpattern\servicestub\ConfigurableStubPaymentService.class
+com\example\designpattern\servicestub\PaymentService.class
+com\example\designpattern\servicestub\StubPaymentService.class

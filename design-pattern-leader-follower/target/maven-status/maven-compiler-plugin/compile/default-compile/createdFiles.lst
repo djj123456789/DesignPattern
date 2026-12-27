@@ -1,0 +1,5 @@
+com\example\designpattern\leaderfollower\LeaderFollowerPool.class
+com\example\designpattern\leaderfollower\Task.class
+com\example\designpattern\leaderfollower\FixedPoolWorker.class
+com\example\designpattern\leaderfollower\LeaderFollowerDemo.class
+com\example\designpattern\leaderfollower\Worker.class

@@ -1,0 +1,4 @@
+com\example\designpattern\bulkhead\UserService.class
+com\example\designpattern\bulkhead\Bulkhead.class
+com\example\designpattern\bulkhead\BulkheadDemo.class
+com\example\designpattern\bulkhead\OrderService.class

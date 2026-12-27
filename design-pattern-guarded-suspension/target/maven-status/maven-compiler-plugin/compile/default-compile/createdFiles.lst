@@ -1,0 +1,5 @@
+com\example\designpattern\guardedsuspension\Request.class
+com\example\designpattern\guardedsuspension\RequestQueue.class
+com\example\designpattern\guardedsuspension\GuardedSuspensionDemo.class
+com\example\designpattern\guardedsuspension\ClientThread.class
+com\example\designpattern\guardedsuspension\ServerThread.class

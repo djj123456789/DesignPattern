@@ -1,0 +1,5 @@
+com\example\designpattern\memento\MementoDemo.class
+com\example\designpattern\memento\NamedSaveManager.class
+com\example\designpattern\memento\Originator.class
+com\example\designpattern\memento\CareTaker.class
+com\example\designpattern\memento\Memento.class

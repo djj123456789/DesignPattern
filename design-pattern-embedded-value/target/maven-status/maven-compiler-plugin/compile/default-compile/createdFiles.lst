@@ -1,0 +1,5 @@
+com\example\designpattern\embeddedvalue\MockDatabase.class
+com\example\designpattern\embeddedvalue\User.class
+com\example\designpattern\embeddedvalue\UserMapper.class
+com\example\designpattern\embeddedvalue\EmbeddedValueDemo.class
+com\example\designpattern\embeddedvalue\Address.class

@@ -1,0 +1,6 @@
+com\example\designpattern\idempotentconsumer\IdempotentConsumer.class
+com\example\designpattern\idempotentconsumer\Message.class
+com\example\designpattern\idempotentconsumer\MessageHandler.class
+com\example\designpattern\idempotentconsumer\NaiveConsumer.class
+com\example\designpattern\idempotentconsumer\IdempotentConsumerDemo.class
+com\example\designpattern\idempotentconsumer\IdempotentConsumerDemo$1.class

@@ -1,0 +1,6 @@
+com\example\designpattern\sessionfacade\OrderService.class
+com\example\designpattern\sessionfacade\InventoryService.class
+com\example\designpattern\sessionfacade\PaymentService.class
+com\example\designpattern\sessionfacade\SessionFacadeDemo.class
+com\example\designpattern\sessionfacade\Client.class
+com\example\designpattern\sessionfacade\OrderFacade.class

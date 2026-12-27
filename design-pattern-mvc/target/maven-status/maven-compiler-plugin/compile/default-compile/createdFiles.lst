@@ -1,0 +1,5 @@
+com\example\designpattern\mvc\Student.class
+com\example\designpattern\mvc\StudentTableView.class
+com\example\designpattern\mvc\StudentController.class
+com\example\designpattern\mvc\MvcDemo.class
+com\example\designpattern\mvc\StudentView.class

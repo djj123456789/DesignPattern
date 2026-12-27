@@ -1,0 +1,8 @@
+com\example\designpattern\specification\Specification.class
+com\example\designpattern\specification\Product.class
+com\example\designpattern\specification\OrSpecification.class
+com\example\designpattern\specification\NameSpecification.class
+com\example\designpattern\specification\SpecificationDemo.class
+com\example\designpattern\specification\AndSpecification.class
+com\example\designpattern\specification\NotSpecification.class
+com\example\designpattern\specification\PriceSpecification.class

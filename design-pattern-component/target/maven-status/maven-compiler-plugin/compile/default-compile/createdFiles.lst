@@ -1,0 +1,9 @@
+com\example\designpattern\component\ComponentDemo.class
+com\example\designpattern\component\ShootComponent.class
+com\example\designpattern\component\Entity.class
+com\example\designpattern\component\InheritanceUnit.class
+com\example\designpattern\component\FlyerShooterUnit.class
+com\example\designpattern\component\ShooterUnit.class
+com\example\designpattern\component\FlyComponent.class
+com\example\designpattern\component\Component.class
+com\example\designpattern\component\MoveComponent.class

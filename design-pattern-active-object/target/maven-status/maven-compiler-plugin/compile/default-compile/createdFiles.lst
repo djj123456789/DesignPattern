@@ -1,0 +1,5 @@
+com\example\designpattern\activeobject\SchedulerThread.class
+com\example\designpattern\activeobject\Task.class
+com\example\designpattern\activeobject\TaskQueue.class
+com\example\designpattern\activeobject\ActiveObjectDemo.class
+com\example\designpattern\activeobject\ActiveObjectProxy.class

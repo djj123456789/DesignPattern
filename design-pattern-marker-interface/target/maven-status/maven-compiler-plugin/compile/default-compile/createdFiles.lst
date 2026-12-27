@@ -1,0 +1,5 @@
+com\example\designpattern\markerinterface\MarkerInterfaceDemo.class
+com\example\designpattern\markerinterface\PersistenceService.class
+com\example\designpattern\markerinterface\Guest.class
+com\example\designpattern\markerinterface\Persistable.class
+com\example\designpattern\markerinterface\User.class

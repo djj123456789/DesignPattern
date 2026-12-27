@@ -1,0 +1,5 @@
+com\example\designpattern\flyweight\ShapeFactory.class
+com\example\designpattern\flyweight\Shape.class
+com\example\designpattern\flyweight\Circle.class
+com\example\designpattern\flyweight\CountingShapeFactory.class
+com\example\designpattern\flyweight\FlyweightDemo.class

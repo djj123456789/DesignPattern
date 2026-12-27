@@ -1,0 +1,5 @@
+com\example\designpattern\producerconsumer\PCQueue.class
+com\example\designpattern\producerconsumer\Producer.class
+com\example\designpattern\producerconsumer\Product.class
+com\example\designpattern\producerconsumer\ProducerConsumerDemo.class
+com\example\designpattern\producerconsumer\Consumer.class

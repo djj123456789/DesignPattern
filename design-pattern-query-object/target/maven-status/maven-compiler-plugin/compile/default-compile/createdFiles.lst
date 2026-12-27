@@ -1,0 +1,5 @@
+com\example\designpattern\queryobject\User.class
+com\example\designpattern\queryobject\QueryBuilder.class
+com\example\designpattern\queryobject\Query.class
+com\example\designpattern\queryobject\QueryObjectDemo.class
+com\example\designpattern\queryobject\UserRepository.class

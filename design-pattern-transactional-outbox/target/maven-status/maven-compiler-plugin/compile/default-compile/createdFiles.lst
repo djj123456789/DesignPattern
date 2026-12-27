@@ -1,0 +1,8 @@
+com\example\designpattern\transactionaloutbox\OutboxStatus.class
+com\example\designpattern\transactionaloutbox\OutboxTable.class
+com\example\designpattern\transactionaloutbox\MessageBroker.class
+com\example\designpattern\transactionaloutbox\OrderServiceDirectSend.class
+com\example\designpattern\transactionaloutbox\OutboxMessage.class
+com\example\designpattern\transactionaloutbox\OrderService.class
+com\example\designpattern\transactionaloutbox\TransactionalOutboxDemo.class
+com\example\designpattern\transactionaloutbox\MessageRelay.class

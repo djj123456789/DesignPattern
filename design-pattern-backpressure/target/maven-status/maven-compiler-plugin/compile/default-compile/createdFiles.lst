@@ -1,0 +1,7 @@
+com\example\designpattern\backpressure\BoundedChannel.class
+com\example\designpattern\backpressure\Item.class
+com\example\designpattern\backpressure\Producer.class
+com\example\designpattern\backpressure\BackpressureDemo.class
+com\example\designpattern\backpressure\ItemChannel.class
+com\example\designpattern\backpressure\SlowConsumer.class
+com\example\designpattern\backpressure\UnboundedChannel.class

@@ -1,0 +1,4 @@
+com\example\designpattern\tabledatagateway\TableDataGatewayDemo.class
+com\example\designpattern\tabledatagateway\UserTableGateway.class
+com\example\designpattern\tabledatagateway\UserMapper.class
+com\example\designpattern\tabledatagateway\UserEntity.class

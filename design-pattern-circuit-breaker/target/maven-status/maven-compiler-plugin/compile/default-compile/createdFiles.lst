@@ -1,0 +1,6 @@
+com\example\designpattern\circuitbreaker\RemoteService.class
+com\example\designpattern\circuitbreaker\CircuitBreaker.class
+com\example\designpattern\circuitbreaker\FlakyRemoteService.class
+com\example\designpattern\circuitbreaker\CircuitBreakerState.class
+com\example\designpattern\circuitbreaker\PatternRemoteService.class
+com\example\designpattern\circuitbreaker\CircuitBreakerDemo.class

@@ -1,0 +1,6 @@
+com\example\designpattern\clientdispatcherserver\ClientDispatcherServerDemo.class
+com\example\designpattern\clientdispatcherserver\Server.class
+com\example\designpattern\clientdispatcherserver\UserServer.class
+com\example\designpattern\clientdispatcherserver\OrderServer.class
+com\example\designpattern\clientdispatcherserver\Dispatcher.class
+com\example\designpattern\clientdispatcherserver\Client.class

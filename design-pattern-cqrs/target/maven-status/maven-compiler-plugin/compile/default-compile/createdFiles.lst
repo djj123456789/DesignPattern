@@ -1,0 +1,7 @@
+com\example\designpattern\cqrs\UserWriteRepository.class
+com\example\designpattern\cqrs\CqrsDemo.class
+com\example\designpattern\cqrs\UserQueryService.class
+com\example\designpattern\cqrs\UserCommandService.class
+com\example\designpattern\cqrs\UserReadRepository.class
+com\example\designpattern\cqrs\User.class
+com\example\designpattern\cqrs\UserView.class

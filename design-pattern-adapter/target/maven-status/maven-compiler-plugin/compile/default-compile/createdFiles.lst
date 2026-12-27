@@ -1,0 +1,9 @@
+com\example\designpattern\adapter\AudioPlayer.class
+com\example\designpattern\adapter\MediaPlayer.class
+com\example\designpattern\adapter\VlcClassAdapter.class
+com\example\designpattern\adapter\VlcPlayer.class
+com\example\designpattern\adapter\AdvancedMediaPlayer.class
+com\example\designpattern\adapter\Mp4ClassAdapter.class
+com\example\designpattern\adapter\Mp4Player.class
+com\example\designpattern\adapter\AdapterDemo.class
+com\example\designpattern\adapter\MediaAdapter.class

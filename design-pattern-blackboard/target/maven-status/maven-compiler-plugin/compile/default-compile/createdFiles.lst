@@ -1,0 +1,6 @@
+com\example\designpattern\blackboard\PrimeFactorExpert.class
+com\example\designpattern\blackboard\SumOfDigitsExpert.class
+com\example\designpattern\blackboard\BlackboardDemo.class
+com\example\designpattern\blackboard\KnowledgeSource.class
+com\example\designpattern\blackboard\BlackboardController.class
+com\example\designpattern\blackboard\Blackboard.class

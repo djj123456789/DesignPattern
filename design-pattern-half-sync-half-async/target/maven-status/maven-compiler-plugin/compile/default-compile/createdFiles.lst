@@ -1,0 +1,6 @@
+com\example\designpattern\halfsynchalfasync\AsyncTaskLayer.class
+com\example\designpattern\halfsynchalfasync\Task.class
+com\example\designpattern\halfsynchalfasync\ThreadPoolAsyncLayer.class
+com\example\designpattern\halfsynchalfasync\SyncWorkerPool.class
+com\example\designpattern\halfsynchalfasync\TaskQueue.class
+com\example\designpattern\halfsynchalfasync\HalfSyncHalfAsyncDemo.class

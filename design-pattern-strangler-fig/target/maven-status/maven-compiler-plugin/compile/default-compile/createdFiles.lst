@@ -1,0 +1,4 @@
+com\example\designpattern\stranglerfig\LegacySystem.class
+com\example\designpattern\stranglerfig\NewSystem.class
+com\example\designpattern\stranglerfig\StranglerFigDemo.class
+com\example\designpattern\stranglerfig\StranglerProxy.class

@@ -1,0 +1,7 @@
+com\example\designpattern\typeobject\SlimeMonster.class
+com\example\designpattern\typeobject\TypeObjectDemo.class
+com\example\designpattern\typeobject\DragonMonster.class
+com\example\designpattern\typeobject\Monster.class
+com\example\designpattern\typeobject\MonsterType.class
+com\example\designpattern\typeobject\MonsterBase.class
+com\example\designpattern\typeobject\MonsterTypeRegistry.class

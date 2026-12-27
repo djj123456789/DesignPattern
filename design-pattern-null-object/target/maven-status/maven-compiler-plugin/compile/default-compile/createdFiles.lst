@@ -1,0 +1,5 @@
+com\example\designpattern\nullobject\CustomerFactory.class
+com\example\designpattern\nullobject\NullCustomer.class
+com\example\designpattern\nullobject\NullObjectDemo.class
+com\example\designpattern\nullobject\AbstractCustomer.class
+com\example\designpattern\nullobject\RealCustomer.class

@@ -1,0 +1,9 @@
+com\example\designpattern\businessdelegate\EjbService.class
+com\example\designpattern\businessdelegate\BusinessLookup.class
+com\example\designpattern\businessdelegate\JmsService.class
+com\example\designpattern\businessdelegate\BusinessDelegateDemo.class
+com\example\designpattern\businessdelegate\ExtendedBusinessLookup.class
+com\example\designpattern\businessdelegate\BusinessService.class
+com\example\designpattern\businessdelegate\Client.class
+com\example\designpattern\businessdelegate\MailService.class
+com\example\designpattern\businessdelegate\BusinessDelegate.class

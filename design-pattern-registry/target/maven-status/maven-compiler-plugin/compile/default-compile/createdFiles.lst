@@ -1,0 +1,5 @@
+com\example\designpattern\registry\Service.class
+com\example\designpattern\registry\UserService.class
+com\example\designpattern\registry\OrderService.class
+com\example\designpattern\registry\Registry.class
+com\example\designpattern\registry\RegistryDemo.class

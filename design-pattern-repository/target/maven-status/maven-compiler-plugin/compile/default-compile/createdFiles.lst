@@ -1,0 +1,4 @@
+com\example\designpattern\repository\RepositoryDemo.class
+com\example\designpattern\repository\InMemoryUserRepository.class
+com\example\designpattern\repository\User.class
+com\example\designpattern\repository\UserRepository.class

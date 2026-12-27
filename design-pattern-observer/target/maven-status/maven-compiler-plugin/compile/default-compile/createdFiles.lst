@@ -1,0 +1,6 @@
+com\example\designpattern\observer\EmailSubscriber.class
+com\example\designpattern\observer\NewsSubscriber.class
+com\example\designpattern\observer\NewsAgency.class
+com\example\designpattern\observer\Subject.class
+com\example\designpattern\observer\ObserverDemo.class
+com\example\designpattern\observer\Observer.class

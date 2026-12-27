@@ -1,0 +1,5 @@
+com\example\designpattern\plugin\PluginDemo.class
+com\example\designpattern\plugin\GreetingPlugin.class
+com\example\designpattern\plugin\Plugin.class
+com\example\designpattern\plugin\UpperCasePlugin.class
+com\example\designpattern\plugin\PluginManager.class

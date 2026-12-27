@@ -1,0 +1,10 @@
+com\example\designpattern\dependencyinjection\FieldInjectedService.class
+com\example\designpattern\dependencyinjection\UserRepository.class
+com\example\designpattern\dependencyinjection\Inject.class
+com\example\designpattern\dependencyinjection\UserServiceImpl.class
+com\example\designpattern\dependencyinjection\User.class
+com\example\designpattern\dependencyinjection\UserService.class
+com\example\designpattern\dependencyinjection\MiniContainer.class
+com\example\designpattern\dependencyinjection\SetterInjectedService.class
+com\example\designpattern\dependencyinjection\DependencyInjectionDemo.class
+com\example\designpattern\dependencyinjection\UserRepositoryImpl.class

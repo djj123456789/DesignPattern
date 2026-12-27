@@ -1,0 +1,4 @@
+com\example\designpattern\copyonwrite\ReaderTask.class
+com\example\designpattern\copyonwrite\CopyOnWriteDemo.class
+com\example\designpattern\copyonwrite\WriterTask.class
+com\example\designpattern\copyonwrite\CopyOnWriteList.class

@@ -1,0 +1,5 @@
+com\example\designpattern\forwarderreceiver\PeerNode.class
+com\example\designpattern\forwarderreceiver\ForwarderReceiverDemo.class
+com\example\designpattern\forwarderreceiver\Receiver.class
+com\example\designpattern\forwarderreceiver\Forwarder.class
+com\example\designpattern\forwarderreceiver\Message.class

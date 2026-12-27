@@ -1,0 +1,7 @@
+com\example\designpattern\metadatamapping\ColumnMapping.class
+com\example\designpattern\metadatamapping\MockDatabase.class
+com\example\designpattern\metadatamapping\Product.class
+com\example\designpattern\metadatamapping\User.class
+com\example\designpattern\metadatamapping\MetadataMapper.class
+com\example\designpattern\metadatamapping\MetadataMappingDemo.class
+com\example\designpattern\metadatamapping\ManualUserMapper.class

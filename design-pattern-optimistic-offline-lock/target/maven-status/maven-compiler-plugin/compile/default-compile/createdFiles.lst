@@ -1,0 +1,6 @@
+com\example\designpattern\optimisticofflinelock\OptimisticLockException.class
+com\example\designpattern\optimisticofflinelock\OptimisticOfflineLockDemo.class
+com\example\designpattern\optimisticofflinelock\VersionNumberDocumentRepository.class
+com\example\designpattern\optimisticofflinelock\DocumentRepository.class
+com\example\designpattern\optimisticofflinelock\Document.class
+com\example\designpattern\optimisticofflinelock\TimestampDocumentRepository.class
